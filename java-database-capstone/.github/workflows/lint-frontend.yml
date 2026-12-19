@@ -1,0 +1,19 @@
+name: Lint Frontend
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save htmlhint stylelint stylelint-config-standard eslint
+      - name: Lint HTML
+        run: npx --no-install htmlhint "app/src/main/resources/**/*.html" || true
+      - name: Lint CSS
+        run: npx --no-install stylelint "app/src/main/resources/static/assets/css/**/*.css" --config .stylelintrc.json || true
+      - name: Lint JS
+        run: npx --no-install eslint "app/src/main/resources/static/js/**/*.js" || true

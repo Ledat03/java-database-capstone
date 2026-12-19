@@ -1,0 +1,10 @@
+.table-header { font-size:16px; color:#015c5d; }
+table { width:100%; border-collapse:collapse; font-family:Arial,sans-serif; margin-top:18px; background:white; border:1px solid #d9e4e4; }
+thead { background:#dfeeee; text-align:left; }
+td,th { padding:12px 16px; text-align:center; border-bottom:1px solid #ddd; }
+tbody tr:nth-child(even) { background:#f9f9f9; }
+tbody tr:hover { background:#e3f4f2; }
+.patient-id { color:#015c5d; cursor:pointer; text-decoration:underline; }
+.prescription-btn { height:28px; cursor:pointer; }
+.date-controls { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+.date-controls input { padding:10px; font-size:15px; border:1px solid #bacaca; border-radius:8px; }

@@ -1,0 +1,6 @@
+.card-actions { background:#015c5d; }
+.card-actions:hover { background:#003e3e; }
+.modalApp { position:fixed; z-index:1001; top:50%; left:50%; transform:translate(-50%,-50%); background:white; padding:24px; width:min(92vw,460px); border-radius:12px; box-shadow:0 10px 28px #0004; display:none; }
+.modalApp.active { display:block; }
+.ripple-overlay { position:fixed; inset:0; background:#0008; z-index:1000; }
+.confirm-booking { width:100%; }

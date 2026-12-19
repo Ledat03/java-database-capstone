@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Admin Dashboard</title>
+<link rel="icon" href="/assets/images/logo/logo.png"><link rel="stylesheet" href="/assets/css/adminDashboard.css"><link rel="stylesheet" href="/assets/css/style.css">
+<script src="/js/util.js" defer></script><script src="/js/render.js" defer></script>
+<script src="/js/components/header.js" defer></script><script src="/js/components/footer.js" defer></script>
+<script type="module" src="/js/adminDashboard.js"></script></head>
+<body><div class="container"><div class="wrapper"><div id="header"></div><main class="main-content"><div class="dashboard-top"><h2>Admin <span>Dashboard</span></h2><button id="addDoctorBtn">Add Doctor</button></div><input id="searchBar" class="searchBar" placeholder="Search doctors by name" aria-label="Search doctors by name"><div class="filter-wrapper"><select class="filter-select" id="filterTime" aria-label="Filter by time"><option value="">Filter by Time</option><option>AM</option><option>PM</option></select><select class="filter-select" id="filterSpecialty" aria-label="Filter by specialty"><option value="">Filter by Specialty</option><option>Cardiologist</option><option>Dermatologist</option><option>Neurologist</option><option>Pediatrician</option><option>Orthopedic</option><option>Gynecologist</option><option>Psychiatrist</option><option>Dentist</option><option>Ophthalmologist</option><option>ENT</option><option>Urologist</option><option>Oncologist</option><option>Gastroenterologist</option><option>General</option></select></div><div id="notice" role="status" class="notice"></div><div id="content"></div></main><div id="footer"></div></div></div>
+<div id="modal" class="modal" role="dialog" aria-modal="true"><div class="modal-content"><button class="close" id="closeModal" aria-label="Close" style="background:none;width:auto;color:#555;padding:0;margin:0">×</button><div id="modal-body"></div></div></div>
+</body></html>
